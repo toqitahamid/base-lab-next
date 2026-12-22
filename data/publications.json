@@ -5,22 +5,25 @@
       {
         "title": "Auditing Weapon Segmentation and Prompted Detection on Real CCTV at a Stated Alarm Rate: A Deployment-Oriented Evaluation",
         "authors": ["Khaled R. Ahmed", "Taminul Islam", "Abdellah Lakhssassi", "Toqi Tahamid Sarker"],
-        "publisher": "Real-World Surveillance (RWS) Workshop at the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+        "publisher": "Real-World Surveillance (RWS) Workshop at the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) (Oral)",
         "doi": "",
-        "url": "",
-        "citationKey": "ahmed2027auditing",
+        "url": "https://openaccess.thecvf.com/content/WACV2027W/RWS/html/Ahmed_Auditing_Weapon_Segmentation_and_Prompted_Detection_on_Real_CCTV_at_WACVW_2027_paper.html",
+        "citationKey": "Ahmed_2027_WACV",
         "type": "conference",
-        "status": "Accepted (Oral)"
+        "abstract": "Weapon segmentation models reach 80.6% mIoU on a public corpus of web and film imagery and are proposed for school and transit surveillance. Yet what they deliver on a real camera, at an alarm rate an operator could review, is unmeasured. In this paper, we audit two model families on staged mock-attack CCTV: public-corpus segmentation models and zero-shot open-vocabulary detectors prompted with weapon names. We formalize a label-free protocol that reports recall against human-annotated boxes at a stated rate of alarms on weapon-free footage of the same camera, and we bound the stronger detector with prompts that name no weapon. We find that off-site segmentation collapses to 5.3% recall at one false blob per weapon-bearing frame and to 0.3% at a calibrated alarm rate. Twenty-five labeled site frames restore 31.9 to 42.5%, while OWLv2 with five prompts and no site labels reaches 54.9%, a lead that does not survive adjustment for three comparisons. About half of the detector's recall on the camera with the most footage survives a prompt that names no weapon, which the axis of false detections per frame cannot reveal. Finally, one threshold raises 0 to 1,807 persistent alarms per camera-hour across eight cameras, and alarms arrive in bursts, which limits how well 9 minutes of calibration footage can fix an alarm rate. We therefore suggest starting from a prompted detector and report the per-camera threshold as a finding and not a procedure, on the evidence of one staged event and for firearms, since the corpus holds 12 knife boxes.",
+        "bibtex": "@InProceedings{Ahmed_2027_WACV,\n    author    = {Ahmed, Khaled R. and Islam, Taminul and Lakhssassi, Abdellah and Sarker, Toqi Tahamid},\n    title     = {Auditing Weapon Segmentation and Prompted Detection on Real CCTV at a Stated Alarm Rate: A Deployment-Oriented Evaluation},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},\n    month     = {January},\n    year      = {2027},\n    pages     = {169-179}\n}"
       },
       {
         "title": "EfficientMTNet: An Ultra-Lightweight Multi-Task Network for Joint Brain Tumor Classification and Segmentation",
         "authors": ["Taminul Islam", "Prapti Roy", "Joseph Kalinzi", "Khaled R. Ahmed"],
         "publisher": "CVPath-Vision4Neuro Workshop at the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
         "doi": "",
-        "url": "",
-        "citationKey": "islam2027efficientmtnet",
+        "url": "https://openaccess.thecvf.com/content/WACV2027W/CVPATHV4N/html/Islam_EfficientMTNet_An_Ultra-Lightweight_Multi-Task_Network_for_Joint_Brain_Tumor_Classification_WACVW_2027_paper.html",
+        "code": "https://github.com/taminulislam/EfficientMTNet",
+        "citationKey": "Islam_2027_WACV",
         "type": "conference",
-        "status": "Accepted"
+        "abstract": "Brain tumor analysis from MRI couples two clinically linked tasks, typing the tumor and delineating its boundary, yet state-of-the-art models use large, often 3D backbones unfit for the portable, point-of-care scanners now reaching bedside and low-resource settings. We present EfficientMTNet, an ultra-lightweight network that jointly classifies and segments brain tumors in one forward pass through a single shared encoder, using only 1.32M parameters. It composes established efficient components, a learning-to-downsample stem, inverted-residual stages, a multi-scale aggregation neck, and lightweight attention, and is trained with a Dice-Focal-Lovasz objective that directly targets intersection-over-union. Against fifteen recent architectures under a shared, same-recipe protocol with patient-level bootstrap intervals, paired tests, and test-time-augmentation parity, EfficientMTNet is the best segmenter at the smallest size on a strict patient-wise three-class split (79.1% mIoU); when the top baselines are retrained under its exact objective the lead narrows to within seed variance, so the robust result is matching a 50x larger network at 1.32M parameters. It again leads segmentation on a second, independent dataset, and single-task controls confirm that joint training aids both tasks. We frame this as a parameter-efficiency benchmark, not a deployment claim: compute is only mid-pack and zero-shot transfer is weak. Code is available at github.com/taminulislam/EfficientMTNet.",
+        "bibtex": "@InProceedings{Islam_2027_WACV,\n    author    = {Islam, Taminul and Roy, Prapti and Kalinzi, Joseph and Ahmed, Khaled R.},\n    title     = {EfficientMTNet: An Ultra-Lightweight Multi-Task Network for Joint Brain Tumor Classification and Segmentation},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},\n    month     = {January},\n    year      = {2027},\n    pages     = {2176-2185}\n}"
       },
       {
         "title": "Stable Scores, Unstable Decisions: Object-Level Predictive Multiplicity in Clinical Microscopy and Computational Pathology",
