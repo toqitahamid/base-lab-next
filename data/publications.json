@@ -30,10 +30,11 @@
         "authors": ["Malek Rababa", "Nisrein Rababa", "Khaled R. Ahmed"],
         "publisher": "CVPath-Vision4Neuro Workshop at the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
         "doi": "",
-        "url": "",
-        "citationKey": "rababa2027stable",
+        "url": "https://openaccess.thecvf.com/content/WACV2027W/CVPATHV4N/html/Rababa_Stable_Scores_Unstable_Decisions_Object-Level_Predictive_Multiplicity_in_Clinical_Microscopy_WACVW_2027_paper.html",
+        "citationKey": "Rababa_2027_WACV",
         "type": "conference",
-        "status": "Accepted"
+        "abstract": "Aggregate microscopy scores can remain stable while models disagree on individual objects. We study object-level predictive multiplicity in Gram-stain detection and nuclei instance segmentation across independently trained seeds. We define multiplicity for variable-size prediction sets using reference-object matching and an unbiased pairwise estimator whose expectation does not depend on model count. On a source-photograph-grouped Gram-stain split, 12 YOLO11s models achieve test mAP50:95 of 0.586+-0.006, yet two seeds disagree on 11.4% of organisms (95% CI 9.7-13.4) and report different class counts on 24.8% of images. Disagreement persists across evaluation settings and detector architectures. On NuInsSeg organ-grouped folds (30,698 nuclei, 31 organs), seed variation in PQ is below 0.005 for YOLO11-seg and Mask R-CNN, yet two YOLO11s-seg models disagree on 6.2% of nuclei; nuclei in annotated vague areas have 1.93x higher multiplicity after adjustment for size, organ, and crowding. Random-patch folds understate multiplicity. Without ground-truth annotations at deployment, a single detector ranks candidates so that reviewing 20% captures 52% of its reviewable errors (random: 20%) and predicts cross-model disagreement with AUROC 0.91. Group-level conformal calibration controls an expected miss-rate target for model-defined candidates. Findings are conditional on the evaluated datasets and splits.",
+        "bibtex": "@InProceedings{Rababa_2027_WACV,\n    author    = {Rababa, Malek and Rababa, Nisrein and Ahmed, Khaled R.},\n    title     = {Stable Scores, Unstable Decisions: Object-Level Predictive Multiplicity in Clinical Microscopy and Computational Pathology},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},\n    month     = {January},\n    year      = {2027},\n    pages     = {2124-2132}\n}"
       }
     ]
   },
